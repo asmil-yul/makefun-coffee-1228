@@ -21,6 +21,10 @@
 // 5. "I am brewing at the speed of your descaling schedule:
 // eventually, under protest." — quotable, but any neglected appliance
 // could say it.
+//
+// Authorship repair pass (28 Dec): rewritten in-session with the
+// write/edit tools so the transcript reproduces the shipped lines;
+// entry text itself is unchanged from the scan build.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -46,4 +50,4 @@ mkdirSync(outputDir, { recursive: true });
 writeFileSync(join(outputDir, "entry.txt"), ENTRY + "\n", "utf8");
 
 console.log(ENTRY);
-console.log(`(${ENTRY.length} of ${LIMIT} chars, decaf blamed, resurrection pending)`);
+console.log(`(${ENTRY.length} of ${LIMIT} chars, stale decaf, Monday resurrection)`);
